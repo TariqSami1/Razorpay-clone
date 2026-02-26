@@ -1,0 +1,19 @@
+.box .blueicon
+{
+    transition:200ms all ease;
+}
+
+.box:hover
+{
+    filter: drop-shadow(4px 2px 15px rgba(0, 0, 0, 0.10));
+}
+
+.box:hover .blueicon
+{
+    background-color:oklch(68.67% 0.17441 247.31);
+}
+
+.cardbox
+{
+    filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.1));
+}
